@@ -1,0 +1,74 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	LunarDartTrapItem: {
+		DisplayName: Lunar Dart Trap Item
+		Tooltip: ""
+	}
+
+	MirrorItem: {
+		DisplayName: Mirror Item
+		Tooltip: ""
+	}
+
+	AdvancedConveyorBeltClockwiseItem: {
+		DisplayName: Advanced Conveyor Belt (Clockwise)
+		Tooltip: ""
+	}
+
+	AdvancedConveyorBeltCounterClockwiseItem: {
+		DisplayName: Advanced Conveyor Belt (Counter Clockwise)
+		Tooltip: ""
+	}
+
+	ConveyorUpgradeI: {
+		DisplayName: Advanced Conveyor Upgrade
+		Tooltip:
+			'''
+			Right Click to upgrade a single conveyor
+			RShift + Right Click to upgrade all connected conveyors
+			'''
+	}
+
+	UltimateConveyorBeltClockwiseItem: {
+		DisplayName: Ultimate Conveyor Belt (Clockwise)
+		Tooltip: ""
+	}
+
+	UltimateConveyorBeltCounterClockwiseItem: {
+		DisplayName: Ultimate Conveyor Belt (Counter Clockwise)
+		Tooltip: ""
+	}
+
+	ConveyorUpgradeII: {
+		DisplayName: Ultimate Conveyor Upgrade
+		Tooltip:
+			'''
+			Right Click to upgrade a single advanced conveyor
+			RShift + Right Click to upgrade all connected advanced conveyors
+			'''
+	}
+
+	SpawnBlockerItem: {
+		DisplayName: Spawn Blocker Item
+		Tooltip: ""
+	}
+
+	Multihammer: {
+		DisplayName: Multihammer
+		Tooltip: ""
+	}
+
+	MiningDummyItem: {
+		DisplayName: Mining Dummy Item
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	LunarDart.DisplayName: Lunar Dart
+	MultihammerHeld.DisplayName: Multihammer
+	LunarBeam.DisplayName: Lunar Beam
+}
+
+NPCs.MirrorLich.DisplayName: Mirror Lich
