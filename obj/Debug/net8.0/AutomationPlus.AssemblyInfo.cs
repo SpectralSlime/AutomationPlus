@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutomationPlus")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2f85ced572a4f4167bd8c94b9fc0af244c875fd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8bfd164fca018f8f5fa869632105fd9ee52d0f78")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutomationPlus")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutomationPlus")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

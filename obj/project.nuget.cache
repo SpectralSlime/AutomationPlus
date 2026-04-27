@@ -1,11 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uOzTo0HrpWQ=",
+  "dgSpecHash": "0lnPd9pzfSs=",
   "success": true,
   "projectFilePath": "/Users/max/Library/Application Support/Terraria/tModLoader/ModSources/AutomationPlus/AutomationPlus.csproj",
-  "expectedPackageFiles": [
-    "/Users/max/.nuget/packages/microsoft.netcore.app.ref/8.0.25/microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
-    "/Users/max/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.25/microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512"
-  ],
+  "expectedPackageFiles": [],
   "logs": []
 }
